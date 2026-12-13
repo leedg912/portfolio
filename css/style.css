@@ -323,7 +323,7 @@ header a{
 .project img {
     width:100%;
     height: 57vh;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .tabs2{
