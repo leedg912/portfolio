@@ -56,6 +56,7 @@
 
 4. 배포 주소 (가산점)
 - https://leedg912.github.io/portfolio/
+- 
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,

@@ -294,8 +294,8 @@ header a{
 }
 
 .panel ul {
-    list-style: circle;   
-    padding: 0;         
+    list-style: circle;
+    padding: 0 0 0 1.2em;
     margin: 0;
 }
 
@@ -448,13 +448,18 @@ header a{
         max-height: 300px;     
         opacity: 1;
         padding: 20px;
-    } 
+    }
 
     .page.one {
         min-height: auto;     
     }
+
     .start {
         height: 40vh;         
+    }
+
+    .name{
+        text-shadow: 2px 2px 4px gray;
     }
 
     .port{
