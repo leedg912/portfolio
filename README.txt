@@ -21,7 +21,7 @@
     #3 윈도우 폼 프로젝트 - 중계 미래탐구 조교업무
     #4 유튜브 운영 - 이뉴오
   · 프로젝트별 이미지 / 제목 / 설명, 제목 클릭 시 관련 자료로 이동(새 탭)
-  · 이미지 크기 통일(object-fit: cover) 
+  · 이미지 크기 통일(object-fit: contian) 
 
 - Footer (#four)
   · THANK YOU! 마무리 문구
@@ -37,6 +37,7 @@
   · 480px 이하: 탭 버튼 간격·글자 크기 조정
   · 글자 크기 clamp() 적용, 375px 화면에서 가로 스크롤 없음 확인
   · PC에서 섹션 단위 스크롤 스냅(scroll-snap)
+  · 이미지 파일마다 크기가 달라 틀 크기를 고정하고 object-fit: contain으로 전체가 보이게 함.
 
 2. 사용한 라이브러리
 - AOS 2.3.1
@@ -56,7 +57,7 @@
 
 4. 배포 주소 (가산점)
 - https://leedg912.github.io/portfolio/
-- 
+- https://leedg912.dothome.co.kr/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
