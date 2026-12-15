@@ -13,6 +13,7 @@
 - About (#two)
   · 프로필 사진, 이름, 생년월일, 연락처(E-mail, TEL, INSTAGRAM, YOUTUBE)
   · ABOUT ME / EDUCATION / SKILLS / EXPERIENCE 탭 메뉴 (data-tab + addEventListener)
+  · Skills: About의 SKILLS 탭 / Contact: About 왼쪽 연락처 영역
 
 - Projects (#three)
   · 프로젝트 4개를 #NUM1~#NUM4 탭으로 전환
@@ -21,7 +22,7 @@
     #3 윈도우 폼 프로젝트 - 중계 미래탐구 조교업무
     #4 유튜브 운영 - 이뉴오
   · 프로젝트별 이미지 / 제목 / 설명, 제목 클릭 시 관련 자료로 이동(새 탭)
-  · 이미지 크기 통일(object-fit: contian) 
+  · 이미지 크기 통일(object-fit: contain) 
 
 - Footer (#four)
   · THANK YOU! 마무리 문구
@@ -67,4 +68,4 @@ Gemini, Copilot 등)를 사용하지 않고 직접 작성했습니다.
 
 학번: 2023100904
 이름: 이동근
-날짜: 2026. 12. 13.
+날짜: 2026. 12. 15.
